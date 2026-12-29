@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use multiMEA, please cite it as below."
+title: "multiMEA"
+abstract: "Desktop application for analysing Multi Channel Systems Cardio2D microelectrode-array recordings."
+type: software
+version: "0.92"
+license: GPL-3.0-only
+authors:
+  - family-names: "Pierpaoli"
+    given-names: "Mattia"
+    email: "mattia.pierpaoli@pg.edu.pl"
